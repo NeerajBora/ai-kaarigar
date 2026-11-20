@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NeuroForge — AI Academy</title>
+  <meta name="description" content="Learn AI the practical way. Hands-on AI classes in prompting, automation, AI agents and AI-powered careers — taught by builders, not textbook readers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ BOOT INTRO (inspired by terminal boot screen) ============ -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot__inner">
+      <p class="boot__head"><span class="dot"></span> NEUROFORGE.ACADEMY — BOOT SEQUENCE</p>
+      <ul class="boot__log" id="bootLog"></ul>
+      <div class="boot__bar"><span id="bootBar"></span></div>
+      <p class="boot__skip">press any key or click to skip</p>
+    </div>
+  </div>
+
+  <!-- ============ STATUS BAR ============ -->
+  <div class="statusbar">
+    <div class="statusbar__left">
+      <span><span class="dot"></span> AI LAB: ONLINE</span>
+      <span class="hide-sm">NEXT COHORT: <b>05 JAN 2027</b></span>
+      <span class="hide-sm">SEATS LEFT: <b id="seats">17</b>/40</span>
+    </div>
+    <div class="statusbar__right">
+      <span id="clock" class="hide-sm">--:--:--</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">◐ <span id="themeLabel">LIGHT</span></button>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="NeuroForge home">
+      <span class="logo__mark">◆</span>
+      <span>Neuro<b>Forge</b></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#why">Why us</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#mentors">Mentors</a>
+      <a href="#programs">Programs</a>
+      <a href="#stories">Stories</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="#programs" class="btn btn--primary btn--sm">Enroll now ➔</a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="kicker"><span class="logo__mark">◆</span> welcome to the lab ✦</p>
+          <h1 class="hero__title">
+            Stop watching AI.<br />
+            <span class="accent">Start building with it.</span>
+          </h1>
+          <p class="hero__role mono">// for <span id="roleText">students</span><span class="caret">_</span></p>
+          <p class="hero__sub">
+            A step-by-step, hands-on blueprint to master prompting, AI automation, no-code AI agents and
+            AI-powered careers. Live classes, real projects, and mentors who actually ship.
+          </p>
+          <div class="hero__ctas">
+            <a href="#programs" class="btn btn--primary">Enroll now ➔</a>
+            <a href="#contact" class="btn btn--ghost">Book a free demo class</a>
+          </div>
+          <ul class="hero__proof mono">
+            <li><b>2,400+</b> learners trained</li>
+            <li><b>4.9/5</b> avg rating</li>
+            <li><b>100%</b> project-based</li>
+          </ul>
+        </div>
+
+        <!-- Live terminal card -->
+        <div class="terminal" aria-label="Example AI workflow running">
+          <div class="terminal__top">
+            <span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>
+            <span class="terminal__title mono">~/neuroforge/week-03 — agent.run</span>
+          </div>
+          <pre class="terminal__body mono" id="terminalBody"></pre>
+        </div>
+      </div>
+
+      <p class="scroll-hint mono">SCROLL TO ENTER ↓</p>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-label="Tools and highlights">
+      <div class="marquee__track mono">
+        <span>CHATGPT</span><i>◆</i><span>CLAUDE</span><i>◆</i><span>GEMINI</span><i>◆</i><span>MIDJOURNEY</span><i>◆</i>
+        <span>N8N · ZAPIER · MAKE</span><i>◆</i><span>PYTHON FOR AI</span><i>◆</i><span>RAG &amp; VECTOR DBS</span><i>◆</i>
+        <span>AI AGENTS</span><i>◆</i><span>CURSOR · CLAUDE CODE</span><i>◆</i><span>AI VIDEO &amp; VOICE</span><i>◆</i>
+        <span>12 WEEKS · LIVE</span><i>◆</i><span>CERTIFICATE + PORTFOLIO</span><i>◆</i>
+        <span>CHATGPT</span><i>◆</i><span>CLAUDE</span><i>◆</i><span>GEMINI</span><i>◆</i><span>MIDJOURNEY</span><i>◆</i>
+        <span>N8N · ZAPIER · MAKE</span><i>◆</i><span>PYTHON FOR AI</span><i>◆</i><span>RAG &amp; VECTOR DBS</span><i>◆</i>
+        <span>AI AGENTS</span><i>◆</i><span>CURSOR · CLAUDE CODE</span><i>◆</i><span>AI VIDEO &amp; VOICE</span><i>◆</i>
+        <span>12 WEEKS · LIVE</span><i>◆</i><span>CERTIFICATE + PORTFOLIO</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ THE GAP ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <p class="eyebrow mono">// THE GAP IS REAL</p>
+        <h2 class="section__title">Skills nobody <span class="accent">taught us.</span></h2>
+        <p class="section__lead">School taught us to memorise. The world now pays people who can think with AI. We close that gap.</p>
+
+        <div class="gap">
+          <div class="gap__col gap__col--old reveal">
+            <p class="gap__label mono">✕ They didn't teach us this…</p>
+            <ul>
+              <li>How to turn a 4-hour task into a 4-minute prompt</li>
+              <li>How to build a chatbot for a real business</li>
+              <li>How to automate emails, sheets and leads</li>
+              <li>How to freelance with AI skills — and get paid</li>
+              <li>How to stay relevant when jobs change overnight</li>
+            </ul>
+          </div>
+          <div class="gap__arrow" aria-hidden="true">➔</div>
+          <div class="gap__col gap__col--new reveal">
+            <p class="gap__label mono">✓ …but you need these to win.</p>
+            <div class="notes">
+              <span class="note n1">Prompt Engineering</span>
+              <span class="note n2">AI Automation</span>
+              <span class="note n3">AI Agents</span>
+              <span class="note n4">AI Content Creation</span>
+              <span class="note n5">Python + APIs</span>
+              <span class="note n6">AI Freelancing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURRICULUM AS PHASES ============ -->
+    <section class="section section--alt" id="curriculum">
+      <div class="container">
+        <p class="eyebrow mono">// CURRICULUM.EVOLUTION</p>
+        <h2 class="section__title">From zero to <span class="accent">AI builder</span> in 12 weeks.</h2>
+        <p class="section__lead">No coding background needed. Every phase ends with a project you can put in your portfolio.</p>
+
+        <div class="phases">
+          <article class="phase reveal">
+            <header>
+              <span class="phase__id mono">PHASE_01 · WK 1–2</span>
+              <h3>AI Foundations &amp; Prompting</h3>
+            </header>
+            <p>How LLMs actually think. Prompt frameworks that work every time — for study, work and business.</p>
+            <ul class="ticks"><li>ChatGPT, Claude &amp; Gemini deep-dive</li><li>Prompt patterns &amp; system prompts</li><li>AI for research, writing &amp; study</li></ul>
+            <div class="tags mono"><span>LLMS</span><span>PROMPTING</span><span>TOKENS</span></div>
+            <p class="phase__ship mono">▸ SHIP: Personal AI prompt library</p>
+          </article>
+
+          <article class="phase reveal">
+            <header>
+              <span class="phase__id mono">PHASE_02 · WK 3–4</span>
+              <h3>AI for Content &amp; Creativity</h3>
+            </header>
+            <p>Images, video, voice and design with AI. Build a content engine that posts while you sleep.</p>
+            <ul class="ticks"><li>Midjourney, image &amp; video gen</li><li>AI voice, captions &amp; editing</li><li>Content calendars on autopilot</li></ul>
+            <div class="tags mono"><span>GEN-IMAGE</span><span>GEN-VIDEO</span><span>VOICE</span></div>
+            <p class="phase__ship mono">▸ SHIP: 30-day AI content pack</p>
+          </article>
+
+          <article class="phase reveal">
+            <header>
+              <span class="phase__id mono">PHASE_03 · WK 5–7</span>
+              <h3>No-Code AI Automation</h3>
+            </header>
+            <p>Connect AI to Gmail, Sheets, WhatsApp and CRMs. Replace boring work with workflows.</p>
+            <ul class="ticks"><li>n8n, Zapier &amp; Make</li><li>Lead capture → AI reply → CRM</li><li>Invoice, email &amp; report bots</li></ul>
+            <div class="tags mono"><span>N8N</span><span>ZAPIER</span><span>WEBHOOKS</span></div>
+            <p class="phase__ship mono">▸ SHIP: A working business automation</p>
+          </article>
+
+          <article class="phase reveal">
+            <header>
+              <span class="phase__id mono">PHASE_04 · WK 8–10</span>
+              <h3>Build AI Apps &amp; Agents</h3>
+            </header>
+            <p>Python basics, APIs, RAG and agents. Build a chatbot trained on your own documents.</p>
+            <ul class="ticks"><li>Python + LLM APIs</li><li>RAG with vector databases</li><li>Tool-using AI agents &amp; vibe-coding</li></ul>
+            <div class="tags mono"><span>PYTHON</span><span>RAG</span><span>AGENTS</span></div>
+            <p class="phase__ship mono">▸ SHIP: Your own AI assistant app</p>
+          </article>
+
+          <article class="phase phase--live reveal">
+            <header>
+              <span class="phase__id mono">PHASE_05 · WK 11–12 <em>● CAPSTONE</em></span>
+              <h3>Career, Freelance &amp; Launch</h3>
+            </header>
+            <p>Package your skills. Portfolio, LinkedIn, client pitching, pricing — and a demo day.</p>
+            <ul class="ticks"><li>Portfolio &amp; personal brand</li><li>Freelancing &amp; agency playbook</li><li>Mock interviews &amp; placement support</li></ul>
+            <div class="tags mono"><span>PORTFOLIO</span><span>CLIENTS</span><span>DEMO DAY</span></div>
+            <p class="phase__ship mono">▸ SHIP: Capstone + certificate</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUTCOMES ============ -->
+    <section class="section" id="outcomes">
+      <div class="container center">
+        <p class="eyebrow mono">// OUTCOMES</p>
+        <h2 class="section__title">we teach you <span class="accent">everything ✨</span></h2>
+        <p class="section__lead">Not passive tutorials. Client-ready, job-ready AI skills — whatever your goal is.</p>
+        <div class="chips">
+          <span class="chip">🧠 Learn the Skill</span>
+          <span class="chip">💼 Get a Job / Placement</span>
+          <span class="chip">🚀 Grow Your Business</span>
+          <span class="chip">💸 Make Money Freelancing</span>
+          <span class="chip">🏢 Start an AI Agency</span>
+          <span class="chip">📈 Grow on Social Media</span>
+          <span class="chip">🎓 Ace Your Studies</span>
+        </div>
+        <a href="#programs" class="btn btn--primary">Enroll now ➔</a>
+      </div>
+    </section>
+
+    <!-- ============ MENTORS ============ -->
+    <section class="section section--alt" id="mentors">
+      <div class="container">
+        <p class="eyebrow mono">// MENTORS</p>
+        <h2 class="section__title">learn from <span class="accent">the builders.</span></h2>
+        <p class="section__lead">People who use AI for a living — not people who read about it.</p>
+
+        <div class="mentors">
+          <article class="mentor reveal">
+            <div class="mentor__avatar" style="--h:150">YN</div>
+            <h3>Your Name</h3>
+            <p class="mentor__role mono">FOUNDER · LEAD MENTOR</p>
+            <p class="mentor__cred">AI automation consultant · 8+ yrs in tech</p>
+            <p>Builds AI workflows for startups and local businesses. Teaches the only way that works — by shipping.</p>
+          </article>
+          <article class="mentor reveal">
+            <div class="mentor__avatar" style="--h:35">AS</div>
+            <h3>Mentor Name</h3>
+            <p class="mentor__role mono">AI ENGINEER · AGENTS &amp; RAG</p>
+            <p class="mentor__cred">Builds LLM products in production</p>
+            <p>Leads the Python, RAG and agents phase. Turns “I can't code” into “I built this”.</p>
+          </article>
+          <article class="mentor reveal">
+            <div class="mentor__avatar" style="--h:280">CR</div>
+            <h3>Mentor Name</h3>
+            <p class="mentor__role mono">CREATOR · AI CONTENT</p>
+            <p class="mentor__cred">1M+ reach with AI-assisted content</p>
+            <p>Runs the creativity phase — image, video and voice workflows that actually grow audiences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOUNDER STORY / UNDERDOG ARC ============ -->
+    <section class="section" id="story">
+      <div class="container story">
+        <div class="story__copy reveal">
+          <p class="eyebrow mono">// THE UNDERDOG ARC</p>
+          <h2 class="section__title">Hey dosto! <span class="accent">started from zero.</span></h2>
+          <p>
+            No fancy degree in AI. No roadmap. Just a small-town learner who figured out that the people
+            winning with AI weren't the smartest — they were the ones who <b>started</b>.
+          </p>
+          <blockquote class="mono">
+            “You don't need to be a coder to build with AI.<br />You need a guide, a plan, and the guts to ship.”
+          </blockquote>
+          <p>NeuroForge is the academy we wish existed when we started — practical, local, affordable and brutally hands-on.</p>
+          <a href="#programs" class="btn btn--primary">Join the next cohort ➔</a>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><b data-count="2400">0</b><span>+ Learners trained</span></div>
+          <div class="stat"><b data-count="350">0</b><span>+ Projects shipped</span></div>
+          <div class="stat"><b data-count="120">0</b><span>+ Freelancers launched</span></div>
+          <div class="stat"><b>NE's 1st</b><span>Hands-on AI lab</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS / PRICING ============ -->
+    <section class="section section--alt" id="programs">
+      <div class="container">
+        <p class="eyebrow mono">// SELECT_PROGRAM</p>
+        <h2 class="section__title">Pick your <span class="accent">path.</span></h2>
+        <p class="section__lead">Online live + offline batches. EMI available. 7-day no-questions refund.</p>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <p class="plan__tag mono">STARTER</p>
+            <h3>AI Essentials</h3>
+            <p class="plan__desc">For students &amp; professionals who want to use AI daily.</p>
+            <p class="plan__was"><s>₹4,999</s> <em class="mono">90% OFF</em></p>
+            <p class="plan__price"><span>₹</span>499 <small>/ 4 weeks</small></p>
+            <ul class="ticks">
+              <li>Phase 01 + 02</li><li>8 live classes + recordings</li><li>Prompt library &amp; templates</li><li>Community access</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="AI Essentials">Enroll now</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <p class="plan__badge mono">● MOST POPULAR</p>
+            <p class="plan__tag mono">PRO</p>
+            <h3>AI Builder Bootcamp</h3>
+            <p class="plan__desc">The full 12-week journey from zero to AI builder.</p>
+            <p class="plan__was"><s>₹14,999</s> <em class="mono">90% OFF</em></p>
+            <p class="plan__price"><span>₹</span>1,499 <small>/ 12 weeks</small></p>
+            <ul class="ticks">
+              <li>All 5 phases + capstone</li><li>36 live classes + 1:1 doubt support</li><li>5 portfolio projects</li><li>Certificate + placement support</li><li>Lifetime recordings</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block" data-plan="AI Builder Bootcamp">Enroll now ➔</a>
+          </article>
+
+          <article class="plan reveal">
+            <p class="plan__tag mono">BUSINESS</p>
+            <h3>AI for Teams</h3>
+            <p class="plan__desc">Custom workshops for businesses, schools &amp; colleges.</p>
+            <p class="plan__was plan__was--spacer" aria-hidden="true">&nbsp;</p>
+            <p class="plan__price plan__price--text">Custom</p>
+            <ul class="ticks">
+              <li>On-site or online</li><li>Tailored automation use-cases</li><li>Done-with-you implementation</li><li>Hire trained talent from us</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="AI for Teams">Talk to us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="stories">
+      <div class="container">
+        <p class="eyebrow mono">// LEARNER_LOGS</p>
+        <h2 class="section__title">the real deal <span class="accent">✦</span></h2>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>“I was a commerce student who'd never written code. Week 8, I built a chatbot for my uncle's shop. Week 12, I had my first paying client.”</blockquote>
+            <figcaption class="mono">— Learner name · BCom student → AI freelancer</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“The automation phase alone saves my team 15 hours a week. Best money I've spent on learning.”</blockquote>
+            <figcaption class="mono">— Learner name · Small business owner</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>“No fluff, no theory dumps. Every class you build something. The mentors actually reply at 11pm.”</blockquote>
+            <figcaption class="mono">— Learner name · Content creator</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--alt" id="faq">
+      <div class="container narrow">
+        <p class="eyebrow mono">// FAQ</p>
+        <h2 class="section__title">Got <span class="accent">questions?</span></h2>
+        <div class="faq">
+          <details>
+            <summary>Who is this course for?</summary>
+            <p>Students, working professionals, business owners, creators and job seekers. If you can use a smartphone, you can start.</p>
+          </details>
+          <details>
+            <summary>Do I need to know coding?</summary>
+            <p>No. Phases 1–3 are completely no-code. In Phase 4 we teach just enough Python to build with AI — from scratch.</p>
+          </details>
+          <details>
+            <summary>What do I need — laptop, software, paid AI tools?</summary>
+            <p>A laptop and internet. We mostly use free tiers of AI tools and show you exactly when a paid plan is worth it.</p>
+          </details>
+          <details>
+            <summary>Are classes online or offline?</summary>
+            <p>Both. Live online batches with recordings, plus offline weekend batches at our lab. Course access stays with you for life.</p>
+          </details>
+          <details>
+            <summary>Will I get a certificate and placement help?</summary>
+            <p>Yes — a certificate on completion, a portfolio of real projects, and placement &amp; freelance support. Companies can also hire from our talent pool.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / FINAL CTA ============ -->
+    <section class="section cta" id="contact">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <div>
+          <p class="eyebrow mono">// INIT_ENROLLMENT</p>
+          <h2 class="section__title">Your AI journey <span class="accent">starts here.</span></h2>
+          <p class="section__lead">Book a free demo class or reserve your seat. We'll reach out on WhatsApp within 24 hours.</p>
+          <ul class="ticks">
+            <li>Free 60-min demo class</li><li>Personal career roadmap call</li><li>EMI &amp; scholarship options</li>
+          </ul>
+        </div>
+        <form class="form" id="enquiryForm" novalidate>
+          <p class="form__head mono">&gt; enroll.request()</p>
+          <label>Name<input name="name" required placeholder="Your name" autocomplete="name" /></label>
+          <label>Phone / WhatsApp<input name="phone" required type="tel" placeholder="+91 ..." autocomplete="tel" /></label>
+          <label>I'm interested in
+            <select name="plan" id="planSelect">
+              <option>Free demo class</option>
+              <option>AI Essentials</option>
+              <option>AI Builder Bootcamp</option>
+              <option>AI for Teams</option>
+            </select>
+          </label>
+          <label>I am a
+            <select name="who">
+              <option>Student</option><option>Working professional</option><option>Business owner</option><option>Creator / Freelancer</option>
+            </select>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Send via WhatsApp ➔</button>
+          <p class="form__note mono" id="formNote">No spam. Ever.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo__mark">◆</span><span>Neuro<b>Forge</b></span></a>
+        <p>A hands-on AI academy for the next generation of builders, creators and founders.</p>
+      </div>
+      <div>
+        <p class="footer__h mono">EXPLORE</p>
+        <a href="#curriculum">Curriculum</a><a href="#programs">Programs</a><a href="#mentors">Mentors</a><a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <p class="footer__h mono">CONNECT</p>
+        <a href="#">Instagram</a><a href="#">YouTube</a><a href="#">LinkedIn</a><a href="#contact">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer__bottom mono">
+      <span>© <span id="year">2026</span> NeuroForge Academy</span>
+      <span>made with ♥ in Assam</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
