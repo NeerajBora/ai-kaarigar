@@ -502,3 +502,36 @@ img { max-width: 100%; display: block; }
 .plan__facts p { margin: 0 0 2px; font-size: 10px; letter-spacing: 0.16em; color: var(--accent); }
 .plan__facts span { font-size: 13px; color: var(--muted); line-height: 1.5; }
 .plans:has(.plan__details[open]) { align-items: start; }
+
+/* ---------- Mobile polish ---------- */
+@media (max-width: 960px) {
+  /* Comfortable tap targets (≥ 44px) */
+  .nav__burger { width: 44px; height: 44px; padding: 10px; margin-right: -6px; }
+  .nav__links a { padding: 14px 0; }
+}
+@media (max-width: 640px) {
+  .theme-toggle { min-height: 32px; padding-inline: 12px; }
+  .footer__grid a:not(.logo) { margin: 0; padding: 9px 0; }
+  .footer__bottom { align-items: center; }
+  .footer__bottom a { display: inline-block; padding: 10px 0; }
+  /* Less dead space under the hero terminal */
+  .terminal__body { min-height: 220px; }
+  /* Small labels: nudge up for legibility */
+  .tags span, .plan__tools span, .sessions__no, .plan__meta, .plan__facts p { font-size: 11px; }
+  /* Course details: reclaim width lost to nested padding */
+  .plan { padding: 22px 18px; }
+  .plan__details summary { padding: 14px 40px 14px 14px; }
+  .plan__details-body { padding: 14px 12px; }
+  .sessions li { padding-left: 12px; }
+  .sessions p { font-size: 14px; }
+  .sessions__do { font-size: 12px; }
+}
+/* Very small phones (iPhone SE, older Androids) */
+@media (max-width: 380px) {
+  .nav { gap: 8px; }
+  .logo { font-size: 18px; white-space: nowrap; gap: 6px; }
+  .nav__cta .btn--sm { padding: 9px 12px; font-size: 13px; white-space: nowrap; }
+  .container, .container.narrow { width: calc(100% - 28px); }
+  .gap__col, .mentor, .quote, .form, .founder { padding: 20px; }
+  .plan { padding: 20px 14px; }
+}
