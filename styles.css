@@ -535,3 +535,5 @@ img { max-width: 100%; display: block; }
   .gap__col, .mentor, .quote, .form, .founder { padding: 20px; }
   .plan { padding: 20px 14px; }
 }
+
+.founder__head .mentor__avatar--icon { font-size: 30px; }
