@@ -1,4 +1,4 @@
-/* NeuroForge — interactions */
+/* AI Kaarigar — interactions */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -37,7 +37,7 @@
     startHero();
   } else {
     const lines = [
-      "> INITIALIZING NEUROFORGE.ACADEMY v2.7 ...",
+      "> INITIALIZING AIKAARIGAR.ACADEMY v2.7 ...",
       "> LOADING LLM_CORE + PROMPT_ENGINE ...",
       "> MOUNTING AUTOMATION_STACK [n8n · zapier · make] ...",
       "> COMPILING CURRICULUM :: 5 PHASES / 12 WEEKS ...",
@@ -105,7 +105,7 @@
     const body = $("#terminalBody");
     const script = [
       ["c", "# week 3: build a lead-reply agent"],
-      ["p", "$ neuroforge run lead-agent.flow"],
+      ["p", "$ kaarigar run lead-agent.flow"],
       ["", "→ trigger: new WhatsApp enquiry"],
       ["", "→ model: classify intent ..."],
       ["w", "  intent = \"course_pricing\" (0.97)"],
@@ -115,7 +115,7 @@
       ["ok", "✓ done in 3.2s — 1 lead handled"],
       ["", ""],
       ["c", "# time saved this week"],
-      ["p", "$ neuroforge stats --me"],
+      ["p", "$ kaarigar stats --me"],
       ["", "  manual hours   : 14.0h → 1.5h"],
       ["ok", "  status         : AI BUILDER ✦"],
     ];
@@ -217,7 +217,7 @@
     });
     if (!ok) { $("#formNote").textContent = "Please fill in your name and phone."; return; }
     const msg =
-      `Hi NeuroForge! I'm ${data.get("name")} (${data.get("who")}).\n` +
+      `Hi AI Kaarigar! I'm ${data.get("name")} (${data.get("who")}).\n` +
       `I'm interested in: ${data.get("plan")}.\nMy number: ${data.get("phone")}`;
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
     $("#formNote").textContent = "Opening WhatsApp… we'll reply within 24 hours.";

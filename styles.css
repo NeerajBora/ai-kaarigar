@@ -1,5 +1,5 @@
 /* ============================================================
-   NeuroForge — AI Academy
+   AI Kaarigar — AI academy website
    Dark terminal / neon aesthetic + warm, friendly coaching tone
    ============================================================ */
 
@@ -469,3 +469,36 @@ img { max-width: 100%; display: block; }
   .logos__track { gap: 48px; }
   .logo-item { font-size: 18px; }
 }
+
+/* ---------- Plan course details (collapsible) ---------- */
+.plan__details {
+  margin: 0 0 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg);
+}
+.plan__details summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding: 13px 44px 13px 16px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
+}
+.plan__details summary::-webkit-details-marker { display: none; }
+.plan__details summary::after {
+  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  font-size: 18px; transition: transform 0.2s;
+}
+.plan__details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.plan__details[open] summary { border-bottom: 1px dashed var(--border); }
+.plan__details summary:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.plan__details-body { padding: 16px; }
+.plan__meta { font-size: 10px; letter-spacing: 0.16em; color: var(--warm); margin: 0 0 14px; }
+.sessions { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; }
+.sessions li { padding: 0 0 12px 14px; border-left: 2px solid color-mix(in srgb, var(--accent) 45%, var(--border)); border-bottom: 1px dashed var(--border); }
+.sessions li:last-child { border-bottom: 0; padding-bottom: 0; }
+.sessions__no { font-size: 10px; letter-spacing: 0.14em; color: var(--muted); }
+.sessions h4 { margin: 3px 0 4px; font-size: 16px; letter-spacing: -0.01em; }
+.sessions p { margin: 0 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.sessions__do { display: block; font-size: 11px; line-height: 1.5; color: var(--accent); }
+.plan__tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.plan__tools span { font-size: 10px; letter-spacing: 0.08em; padding: 4px 8px; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); }
+.plan__facts { display: grid; gap: 10px; }
+.plan__facts div { padding: 10px 12px; border-radius: 8px; background: var(--surface-2); }
+.plan__facts p { margin: 0 0 2px; font-size: 10px; letter-spacing: 0.16em; color: var(--accent); }
+.plan__facts span { font-size: 13px; color: var(--muted); line-height: 1.5; }
+.plans:has(.plan__details[open]) { align-items: start; }
