@@ -561,3 +561,7 @@ img { max-width: 100%; display: block; }
   .team__spec .terminal__body { font-size: 12.5px; padding: 16px; }
   .principle p { font-size: 16px; }
 }
+.team__logos { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; padding: 14px 20px; border-top: 1px solid #16211b; background: #0a100d; }
+.team__logos span { font-size: 10.5px; letter-spacing: 0.18em; color: #6f8578; margin-right: 2px; }
+.team__logos img { height: 16px; width: auto; filter: brightness(0) invert(1); opacity: 0.72; }
+.team__logos img[alt="Oracle"] { height: 20px; }
