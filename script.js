@@ -10,17 +10,18 @@
   // ---------- Theme toggle ----------
   const root = document.documentElement;
   const label = $("#themeLabel");
-  const setTheme = (t) => {
+  // Light is the default; only an explicit toggle is remembered.
+  const setTheme = (t, remember) => {
     if (t === "light") root.setAttribute("data-theme", "light");
     else root.removeAttribute("data-theme");
     label.textContent = t === "light" ? "DARK" : "LIGHT";
-    try { localStorage.setItem("nf-theme", t); } catch (_) {}
+    if (remember) { try { localStorage.setItem("ak-theme", t); } catch (_) {} }
   };
   let saved = null;
-  try { saved = localStorage.getItem("nf-theme"); } catch (_) {}
-  setTheme(saved || "dark");
+  try { saved = localStorage.getItem("ak-theme"); } catch (_) {}
+  setTheme(saved === "dark" ? "dark" : "light");
   $("#themeToggle").addEventListener("click", () =>
-    setTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light")
+    setTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light", true)
   );
 
   // ---------- Boot intro (once per session) ----------

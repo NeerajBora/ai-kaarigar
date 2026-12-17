@@ -1,14 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(localStorage.getItem("ak-theme")==="dark")document.documentElement.removeAttribute("data-theme")}catch(e){}</script>
   <title>AI Kaarigar — Learn to Build with AI</title>
   <meta name="description" content="Learn AI the practical way. Hands-on AI classes in prompting, automation, AI agents and AI-powered careers — taught by builders, not textbook readers." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=12" />
+  <link rel="stylesheet" href="styles.css?v=13" />
 </head>
 <body>
 
@@ -31,7 +32,7 @@
     </div>
     <div class="statusbar__right">
       <span id="clock" class="hide-sm">--:--:--</span>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">◐ <span id="themeLabel">LIGHT</span></button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">◐ <span id="themeLabel">DARK</span></button>
     </div>
   </div>
 
@@ -614,6 +615,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>
