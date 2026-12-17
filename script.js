@@ -5,7 +5,7 @@
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // ---------- Config: change these ----------
-  const WHATSAPP_NUMBER = "919999999999"; // country code + number, no "+"
+  const WHATSAPP_NUMBER = "918876449905"; // country code + number, no "+"
 
   // ---------- Theme toggle ----------
   const root = document.documentElement;
