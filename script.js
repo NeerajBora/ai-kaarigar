@@ -34,7 +34,8 @@
   };
   if (seenBoot || reduced) {
     boot.remove();
-    startHero();
+    // Defer so the hero code further down is initialised before it runs.
+    setTimeout(startHero, 0);
   } else {
     const lines = [
       "> INITIALIZING AIKAARIGAR.ACADEMY v2.7 ...",
